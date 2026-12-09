@@ -1,83 +1,17 @@
-# 👋 Hi, I'm Jaehun Song
+# Jaehun Song
 
-### Computer Science Student @ KAIST
+Computer Science Undergrad @ KAIST<br>
+Intern @ i-Scream Media
 
-### Interested in AI, Education, and Building Products.
+## About
 
-I'm a Computer Science student who enjoys turning ideas into products.
+I learn by building. I work across AI (image generation, LLMs, agents, RAG), backend engineering, developer tools and productivity systems, and I'm drawn to early-stage startups where one engineer takes a product from idea to scale.
 
-Rather than only studying technologies, I like learning by building, experimenting, and shipping projects.
+## Tech Stack
 
-Currently exploring AI, software engineering, and startup ecosystems.
+[![Tech Stack](https://go-skill-icons.vercel.app/api/icons?i=py,pytorch,cuda,huggingface,ollama,ts,rust,postgres,docker)](https://github.com/LelouchFR/skill-icons)
 
----
-
-## 🚀 What I'm Doing Now
-
-* 🎓 Studying Computer Science at KAIST
-* 🌱 Learning software engineering through projects
-* 🤖 Exploring AI systems and automation
-* 🏗️ Interested in startups and product development
-* 📚 Continuously improving problem-solving and engineering skills
-
----
-
-## 💡 About Me
-
-I enjoy solving problems through software and learning by building.
-
-My long-term goal is to become an engineer who can contribute from the earliest stages of a startup, from idea validation to product development and scaling.
-
-I'm particularly interested in:
-
-* Artificial Intelligence
-* Developer Tools
-* SaaS Products
-* Productivity Systems
-* Backend Engineering
-* Startup Ecosystems
-
----
-
-## 🛠 Tech Stack
-
-### Core
-
-[![Core](https://skillicons.dev/icons?i=py,pytorch,ts,nodejs)](https://skillicons.dev)
-
-### Infrastructure
-
-[![Infrastructure](https://skillicons.dev/icons?i=docker,git,postgres,aws,linux)](https://skillicons.dev)
-
-### Currently Exploring
-
-Image Generation · LLMs · AI Agents
-
----
-
-## 📌 Projects
-
-Currently reorganizing my repositories and building projects that I am proud to showcase.
-
-Coming Soon 🚧
-
----
-
-## 🧠 Learning Journey
-
-Some topics I'm currently exploring:
-
-* AI Agents
-* RAG System
-* Image Generation
-* Cloud Infrastructure
-* Product Thinking
-
----
-
-## 📈 GitHub Stats
-
-![](http://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=sjh354&theme=default)
+## Contributions
 
 <picture>
   <source
@@ -94,27 +28,6 @@ Some topics I'm currently exploring:
   />
 </picture>
 
----
+## Links
 
-## 🎯 Goals
-
-### 2026
-
-* [ ] Build and deploy several complete projects
-* [ ] Develop strong software engineering fundamentals
-* [ ] Contribute to open source
-
-### Long-Term
-
-* [ ] Build products that solve real-world problems
-* [ ] Gain experience in startup environments
-* [ ] Join or create a startup
-
----
-
-## 📫 Connect
-
-* GitHub: https://github.com/sjh354
-* Blog: https://sjh354.github.io
-* Linkedin: https://www.linkedin.com/in/sjh354
-
+[Blog](https://sjh354.github.io) · [LinkedIn](https://www.linkedin.com/in/sjh354)
